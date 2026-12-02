@@ -42,6 +42,7 @@ minimumReleaseAgeExclude:
   - '@nl-rvo/*'
   - '@rijkshuisstijl-community/*'
   - '@utrecht/*'
+  - cross-spawn@6.0.7 || 7.1.0
 
 overrides:
   form-data@>=4.0.0 <4.0.6: ^4.0.6
@@ -60,6 +61,8 @@ overrides:
   js-yaml@>=3.0.0 <3.15.2: ^3.15.2
   source-map-js@<1.2.2: ^1.2.2
   webpack-dev-middleware@>=7.0.0 <7.4.5: ^7.4.5
+  cross-spawn@<6.0.7: ^6.0.7
+  cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
 
 # Configure pnpm to save exact version numbers (not including ^ or ~) in package.json. Lock dependencies to specific
 # versions to ensure reproducible installs and prevent automatic upgrades to newer minor or patch releases.
