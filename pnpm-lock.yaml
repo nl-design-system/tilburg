@@ -307,8 +307,8 @@ importers:
         specifier: 8.6.19
         version: 8.6.19(react@18.3.1)(storybook@8.6.19(prettier@3.9.10)(supports-color@9.4.0))
       '@storybook/addon-viewport':
-        specifier: 8.6.19
-        version: 8.6.19(storybook@8.6.19(prettier@3.9.10)(supports-color@9.4.0))
+        specifier: 9.0.8
+        version: 9.0.8
       '@storybook/manager-api':
         specifier: 8.6.19
         version: 8.6.19(storybook@8.6.19(prettier@3.9.10)(supports-color@9.4.0))
@@ -3590,10 +3590,8 @@ packages:
       react:
         optional: true
 
-  '@storybook/addon-viewport@8.6.19':
-    resolution: {integrity: sha512-D/N+NoDT0ulRcNLw+BPtFD9yNF9GkelvbPzl6vr1StGkciAHVeQFVt13RfZwSPk8txglSESWRtAiuu9XE8g49g==}
-    peerDependencies:
-      storybook: ^8.6.19
+  '@storybook/addon-viewport@9.0.8':
+    resolution: {integrity: sha512-HgIFDzNXvMx0zQBM5mhwBoAJlrF9KRlxNCZnJbqrFLCJO4Ps2PMtB0HRGHcg0gm3RLcqyps0DpiF7wll3udb7Q==}
 
   '@storybook/angular@9.1.21':
     resolution: {integrity: sha512-cSHNFd4Qyg8TJSkofjLS9O1EUu2PLIoL1qStHvO3rC7DIIFUXbt+2OyRml41ozK61voxNnjYsPm53DFVYRzy8g==}
@@ -7153,9 +7151,6 @@ packages:
     resolution: {integrity: sha512-hdN1wVrZbb29eBGiGjJbeP8JbKjq1urkHJ/LIP/NY48MZ1QVXUsQBV1G1zvYFHn1XE06cwjBsOI2K3Ulnj1YXQ==}
     engines: {node: '>=8'}
 
-  map-or-similar@1.5.0:
-    resolution: {integrity: sha512-0aF7ZmVon1igznGI4VS30yugpduQW3y3GkcgGJOp7d8x8QrizhigUxjI/m2UojsXXto+jLAH3KSz+xOJTiORjg==}
-
   markdown-it@15.0.3:
     resolution: {integrity: sha512-+Az7Ojz3iRGu8KYMvJ6xVhvrxP3eE+vEtJX75Ow88XBpcQNV/0lGX5ZynIIBftREo4DC2jsveAMDaeltmm8QvQ==}
     hasBin: true
@@ -7223,9 +7218,6 @@ packages:
 
   memfs@4.79.0:
     resolution: {integrity: sha512-vDFqA9WSa//xa3XIKwMmVqxgWWft4PMKW0k69gBM2rYOzZ3VqL9BrK3Kyl45jSxS7qImDgwejZzEb/xDWhP37g==}
-
-  memoizerific@1.11.3:
-    resolution: {integrity: sha512-/EuHYwAPdLtXwAwSZkh/Gutery6pD2KYd44oQLhAvQp/50mpyduZh8Q7PYHXTCJ+wuXxt7oij2LXyIJOOYFPog==}
 
   memorystream@0.3.1:
     resolution: {integrity: sha512-S3UwM3yj5mtUSEfP41UZmt/0SCoVYUcU1rkXv+BQ5Ig8ndL4sPoJNBUJERafdPb5jjHJGuMgytgKvKIf58XNBw==}
@@ -14088,10 +14080,7 @@ snapshots:
     optionalDependencies:
       react: 18.3.1
 
-  '@storybook/addon-viewport@8.6.19(storybook@8.6.19(prettier@3.9.10)(supports-color@9.4.0))':
-    dependencies:
-      memoizerific: 1.11.3
-      storybook: 8.6.19(prettier@3.9.10)(supports-color@9.4.0)
+  '@storybook/addon-viewport@9.0.8': {}
 
   '@storybook/angular@9.1.21(d9ebd45249841d2230dd3b01e4d9dc77)':
     dependencies:
@@ -18644,8 +18633,6 @@ snapshots:
 
   map-obj@4.3.0: {}
 
-  map-or-similar@1.5.0: {}
-
   markdown-it@15.0.3:
     dependencies:
       argparse: 3.0.4
@@ -18810,10 +18797,6 @@ snapshots:
       thingies: 2.6.1(tslib@2.9.1)
       tree-dump: 1.1.0(tslib@2.9.1)
       tslib: 2.9.1
-
-  memoizerific@1.11.3:
-    dependencies:
-      map-or-similar: 1.5.0
 
   memorystream@0.3.1: {}
 
