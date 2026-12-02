@@ -63,6 +63,7 @@ overrides:
   webpack-dev-middleware@>=7.0.0 <7.4.5: ^7.4.5
   cross-spawn@<6.0.7: ^6.0.7
   cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
+  websocket-driver@<0.8.0: ^0.8.0
 
 # Configure pnpm to save exact version numbers (not including ^ or ~) in package.json. Lock dependencies to specific
 # versions to ensure reproducible installs and prevent automatic upgrades to newer minor or patch releases.
