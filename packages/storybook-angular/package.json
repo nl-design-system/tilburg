@@ -33,7 +33,7 @@
     "@gemeente-tilburg/components-css": "workspace:*",
     "@gemeente-tilburg/design-tokens": "workspace:*",
     "@gemeente-tilburg/font": "workspace:*",
-    "@storybook/addon-a11y": "9.1.21",
+    "@storybook/addon-a11y": "11.0.3",
     "@storybook/addon-docs": "9.1.21",
     "@storybook/angular": "9.1.21",
     "@types/react": "18.3.12",
